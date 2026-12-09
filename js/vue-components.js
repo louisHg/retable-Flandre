@@ -184,7 +184,7 @@
         template: `
             <section class="section-padding" style="background: var(--theme-site); padding-top: 80px; padding-bottom: 80px;">
                 <div class="container">
-                    <div class="row align-items-center g-5">
+                    <div class="row align-items-center gx-4 gy-5">
                         <div class="col-lg-5 col-12">
                             <img src="images/previous-image/blason.jpg" class="img-fluid w-100 rounded-4 shadow-sm"
                                  style="object-fit: cover;" alt="Blason Retables de Flandre">
@@ -572,7 +572,8 @@
                     <div class="rf-actu-search mb-3" style="max-width:520px;">
                         <i class="bi bi-search"></i>
                         <input type="search" v-model="search"
-                               placeholder="Rechercher une église (Wormhout, vitraux, romane...)"
+                               placeholder="Rechercher une église…"
+                               title="Ex. : Wormhout, vitraux, romane"
                                aria-label="Rechercher une église">
                     </div>
 
@@ -676,11 +677,15 @@
             // relatifs à l'image, pas au conteneur)
             mapAreaStyle() {
                 if (!this.mapBox) return { display: 'none' };
+                // Pastilles proportionnelles au plan affiché (bornées 26–40px),
+                // pour limiter les chevauchements sur petit écran
+                const size = Math.round(Math.max(26, Math.min(40, this.mapBox.width * 0.065)));
                 return {
                     left: this.mapBox.left + 'px',
                     top: this.mapBox.top + 'px',
                     width: this.mapBox.width + 'px',
-                    height: this.mapBox.height + 'px'
+                    height: this.mapBox.height + 'px',
+                    '--rf-marker': size + 'px'
                 };
             }
         },
@@ -723,6 +728,19 @@
             },
             selectPoint(idx) {
                 this.activeIdx = this.activeIdx === idx ? null : idx;
+                if (this.activeIdx !== null) this.$nextTick(() => this.revealActiveMarker());
+            },
+            // Mobile/tablette : le corps de la modale défile (plan puis liste).
+            // On ramène la pastille active dans le haut de l'écran, au-dessus du panneau de détail.
+            revealActiveMarker() {
+                const body = this.$refs.body;
+                if (!body || window.matchMedia('(min-width: 992px)').matches) return;
+                const marker = body.querySelector('.rf-plan-modal-marker.active');
+                if (!marker) return;
+                const b = body.getBoundingClientRect();
+                const m = marker.getBoundingClientRect();
+                const target = body.scrollTop + (m.top - b.top) - b.height * 0.25;
+                body.scrollTo({ top: Math.max(0, target), behavior: 'smooth' });
             },
             measureMap() {
                 const wrap = this.$refs.mapwrap;
@@ -741,17 +759,19 @@
         template: `
             <div v-if="open && plan" class="rf-plan-modal" role="dialog" aria-modal="true"
                  @click.self="close">
-                <button type="button" class="rf-plan-modal-close" @click="close" aria-label="Fermer">✕</button>
-
                 <div class="rf-plan-modal-content">
+                    <button type="button" class="rf-plan-modal-close" @click="close" aria-label="Fermer">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+
                     <header class="rf-plan-modal-header">
-                        <h3>{{ churchName }} — Plan interactif</h3>
+                        <h3>{{ churchName }} <span>— Plan interactif</span></h3>
                         <p class="text-muted mb-0">
-                            Cliquez sur un numéro du plan ou de la liste pour découvrir l'élément correspondant.
+                            Sélectionnez un numéro sur le plan ou dans la liste.
                         </p>
                     </header>
 
-                    <div class="rf-plan-modal-body">
+                    <div class="rf-plan-modal-body" ref="body" :class="{ 'has-active': activePoint }">
                         <div class="rf-plan-modal-mapwrap" ref="mapwrap">
                             <img :src="plan.plan" :alt="'Plan de ' + churchName" class="rf-plan-modal-map"
                                  ref="mapimg" @load="measureMap">
@@ -769,27 +789,32 @@
                             </div>
                         </div>
 
-                        <aside class="rf-plan-modal-side" :class="{ 'is-active': activePoint }">
-                            <button type="button" class="rf-plan-popup-close"
-                                    @click="selectPoint(activeIdx)" aria-label="Fermer la description">✕</button>
-
-                            <div v-if="activePoint" class="rf-plan-modal-detail">
-                                <div class="rf-plan-modal-detail-num">{{ labelOf(activePoint) }}</div>
-                                <h4>{{ activePoint.title }}</h4>
-                                <p v-html="activePoint.body"></p>
-                            </div>
-                            <div v-else class="rf-plan-modal-detail rf-plan-modal-detail-empty">
-                                <i class="bi bi-info-circle"></i>
-                                <p>Sélectionnez un numéro pour afficher sa description.</p>
+                        <aside class="rf-plan-modal-side">
+                            <div class="rf-plan-detail-wrap" :class="{ 'is-active': activePoint }">
+                                <button v-if="activePoint" type="button" class="rf-plan-popup-close"
+                                        @click="selectPoint(activeIdx)" aria-label="Fermer la description">
+                                    <i class="bi bi-x-lg"></i>
+                                </button>
+                                <div v-if="activePoint" :key="activeIdx" class="rf-plan-modal-detail">
+                                    <div class="rf-plan-modal-detail-num">{{ labelOf(activePoint) }}</div>
+                                    <h4>{{ activePoint.title }}</h4>
+                                    <p v-html="activePoint.body"></p>
+                                </div>
+                                <div v-else class="rf-plan-modal-detail rf-plan-modal-detail-empty">
+                                    <i class="bi bi-info-circle"></i>
+                                    <p>Sélectionnez un numéro pour afficher sa description.</p>
+                                </div>
                             </div>
 
                             <h5 class="rf-plan-modal-list-title">Tous les éléments</h5>
                             <ol class="rf-plan-modal-list">
-                                <li v-for="(p, idx) in points" :key="idx"
-                                    :class="{ active: idx === activeIdx }"
-                                    @click="selectPoint(idx)">
-                                    <span class="rf-plan-modal-list-num">{{ labelOf(p) }}</span>
-                                    {{ p.title }}
+                                <li v-for="(p, idx) in points" :key="idx">
+                                    <button type="button" :class="{ active: idx === activeIdx }"
+                                            :aria-pressed="idx === activeIdx ? 'true' : 'false'"
+                                            @click="selectPoint(idx)">
+                                        <span class="rf-plan-modal-list-num">{{ labelOf(p) }}</span>
+                                        <span>{{ p.title }}</span>
+                                    </button>
                                 </li>
                             </ol>
                         </aside>
@@ -1144,7 +1169,8 @@
                         <div class="rf-actu-search">
                             <i class="bi bi-search"></i>
                             <input type="search" v-model="search"
-                                   placeholder="Rechercher (AG, visite, Boeschèpe, formation...)"
+                                   placeholder="Rechercher une actualité…"
+                               title="Ex. : AG, visite, Boeschèpe, formation"
                                    aria-label="Rechercher dans les actualités">
                         </div>
                         <div class="rf-actu-filters">

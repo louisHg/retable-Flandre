@@ -2,7 +2,7 @@
 .rf-news-banner {
   background: linear-gradient(135deg, var(--primary-color) 0%, #6B85AE 100%);
   color: #fff;
-  padding: 8px 0;
+  padding: 0;
 }
 
 .rf-news-banner-inner {
@@ -49,6 +49,9 @@
   text-overflow: ellipsis;
   flex: 1;
   min-width: 0;
+  /* Zone de tap ≥ 44px : le lien occupe toute la hauteur du bandeau */
+  display: block;
+  line-height: 44px;
 }
 
 .rf-news-banner-link:hover {
@@ -61,11 +64,12 @@
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 12px;
   margin-left: 4px;
 }
 
 .rf-news-banner-dot {
+  position: relative;
   width: 7px;
   height: 7px;
   padding: 0;
@@ -74,6 +78,13 @@
   background: rgba(255, 255, 255, 0.4);
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* Zone de tap élargie (invisible) autour du point */
+.rf-news-banner-dot::after {
+  content: '';
+  position: absolute;
+  inset: -18px -6px;
 }
 
 .rf-news-banner-dot:hover {

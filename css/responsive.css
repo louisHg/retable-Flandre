@@ -469,3 +469,34 @@ img {
         --bs-gutter-x: 2rem;
     }
 }
+
+/* ─────────────────────────────────────────────────────
+   26. RANGÉE DE BOUTONS — côte à côte, pleine largeur empilés sur mobile
+───────────────────────────────────────────────────── */
+.rf-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+@media (max-width: 575px) {
+    .rf-btn-row > .btn {
+        flex: 1 1 100%;
+    }
+}
+
+/* ─────────────────────────────────────────────────────
+   27. CARTES — padding resserré sur petit écran
+   (le padding desktop réduisait la colonne de texte à ~210px en 320px)
+───────────────────────────────────────────────────── */
+@media (max-width: 575px) {
+    .rf-card-body,
+    .rf-card-body-lg,
+    .rf-panorama-card {
+        padding: 1.25rem 1.1rem;
+    }
+
+    .rf-panorama-card .btn {
+        width: 100%;
+    }
+}
