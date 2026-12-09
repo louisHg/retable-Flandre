@@ -734,7 +734,14 @@
             // On ramène la pastille active dans le haut de l'écran, au-dessus du panneau de détail.
             revealActiveMarker() {
                 const body = this.$refs.body;
-                if (!body || window.matchMedia('(min-width: 992px)').matches) return;
+                if (!body) return;
+                // Desktop : le détail est en tête de la colonne de droite ; si la liste
+                // a été défilée, on remonte pour qu'il soit visible
+                if (window.matchMedia('(min-width: 992px)').matches) {
+                    const side = this.$refs.side;
+                    if (side && side.scrollTop > 0) side.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
                 const marker = body.querySelector('.rf-plan-modal-marker.active');
                 if (!marker) return;
                 const b = body.getBoundingClientRect();
@@ -789,7 +796,7 @@
                             </div>
                         </div>
 
-                        <aside class="rf-plan-modal-side">
+                        <aside class="rf-plan-modal-side" ref="side">
                             <div class="rf-plan-detail-wrap" :class="{ 'is-active': activePoint }">
                                 <button v-if="activePoint" type="button" class="rf-plan-popup-close"
                                         @click="selectPoint(activeIdx)" aria-label="Fermer la description">
