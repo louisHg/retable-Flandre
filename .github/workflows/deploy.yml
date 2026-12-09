@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       # Cache-busting : ajoute ?v=<commit> aux JS/CSS locaux de chaque page, pour
       # que les navigateurs rechargent ces fichiers à chaque déploiement au lieu
