@@ -241,7 +241,7 @@ iframe {
    12. NEWSLETTER CTA — icône plus petite sur mobile
 ───────────────────────────────────────────────────── */
 @media (max-width: 575px) {
-    .bi-newspaper {
+    .bi-newspaper[style*="font-size"] {
         font-size: 2.5rem !important;
     }
 
@@ -251,43 +251,15 @@ iframe {
 }
 
 /* ─────────────────────────────────────────────────────
-   13. FOOTER SVG — hauteur réduite sur mobile
+   13. FOOTER — vague + bandeau (voir main.css)
+   Sur mobile : © et signature centrés, l'un sous l'autre.
 ───────────────────────────────────────────────────── */
-.site-footer {
-    padding-bottom: 120px;
-}
-
-@media (min-width: 992px) {
-    .site-footer {
-        padding-bottom: 200px;
-    }
-}
-
-/* © et signature empilés sur petit écran (sinon ils se chevauchent) */
 @media (max-width: 575px) {
-    .rf-footer-copy,
-    .rf-footer-signature {
-        left: 0;
-        right: 0;
+    .rf-footer-bar {
+        flex-direction: column;
+        justify-content: center;
         text-align: center;
-    }
-
-    .rf-footer-copy {
-        bottom: 32px;
-    }
-}
-
-/* © et signature empilés sur petit écran (sinon ils se chevauchent) */
-@media (max-width: 575px) {
-    .rf-footer-copy,
-    .rf-footer-signature {
-        left: 0;
-        right: 0;
-        text-align: center;
-    }
-
-    .rf-footer-copy {
-        bottom: 32px;
+        padding: 0 16px calc(18px + env(safe-area-inset-bottom));
     }
 }
 
@@ -298,18 +270,6 @@ iframe {
     /* Photo grids dans visiteDesEglises */
     .row.g-3 img.img-fluid.rounded-4 {
         height: 150px !important;
-    }
-}
-
-/* ─────────────────────────────────────────────────────
-   15. SIDEBAR FAB — position ajustée petits écrans
-───────────────────────────────────────────────────── */
-@media (max-width: 360px) {
-    .rf-sidebar-fab {
-        top: 10px;
-        left: 10px;
-        width: 44px;
-        height: 44px;
     }
 }
 
@@ -433,3 +393,79 @@ img {
     }
 }
 
+
+/* ─────────────────────────────────────────────────────
+   24. BOUTONS — gabarit homogène sur mobile
+   Même hauteur, même typo, icône + texte centrés, jamais coupés.
+───────────────────────────────────────────────────── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn > .bi {
+    flex-shrink: 0;
+}
+
+/* Bouton outline aligné sur la forme pilule des custom-btn */
+.btn-outline-secondary {
+    border-radius: var(--border-radius-large);
+    border-width: 2px;
+    font-weight: var(--font-weight-bold);
+}
+
+@media (max-width: 575px) {
+    .btn,
+    .btn-sm,
+    .btn-lg,
+    .custom-btn {
+        font-size: .95rem;
+        padding: 11px 20px;
+        min-height: 46px;
+        white-space: normal;
+    }
+
+    /* Inline styles de taille posés sur certains boutons (hero) */
+    .btn[style*="font-size"] {
+        font-size: .95rem !important;
+        padding: 11px 20px !important;
+    }
+
+    /* En-têtes de section « Titre … [Bouton] » : bouton pleine largeur sous le titre */
+    .d-flex.justify-content-between.flex-wrap > .btn,
+    .d-flex.justify-content-between.flex-wrap > a.btn {
+        width: 100%;
+    }
+
+    /* Boutons d'appel à l'action isolés ou groupés et centrés : pleine largeur, empilés */
+    .about-section .btn,
+    .text-center > .btn {
+        width: 100%;
+        margin: 0 0 .75rem 0 !important;
+    }
+
+    .text-center > .btn:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    /* Fiche produit boutique : prix au-dessus, bouton pleine largeur */
+    .rf-product-footer {
+        flex-wrap: wrap;
+    }
+
+    .rf-product-footer .btn {
+        flex: 1 1 100%;
+    }
+}
+
+/* ─────────────────────────────────────────────────────
+   25. GOUTTIÈRES — g-5 trop large pour le padding du container mobile
+   (évite le débordement de 8px de chaque côté)
+───────────────────────────────────────────────────── */
+@media (max-width: 767px) {
+    .row.g-5 {
+        --bs-gutter-x: 2rem;
+    }
+}
