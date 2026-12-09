@@ -275,8 +275,15 @@ Pas de `node_modules`, pas de `dist/`, pas de `.cache/` — le repo contient exa
 
 Tout le contenu du dossier est déployable tel quel sur n'importe quel hébergeur statique (Ionos, GitHub Pages, Netlify, OVH mutualisé…). Pas d'étape de build.
 
-Inclure : tous les `.html`, `.css`, `.js`, `images/`, `fonts/`.
+Inclure : tous les `.html`, `.css`, `.js`, `images/`, `fonts/`, `.htaccess`.
 Exclure : `.git/`, `.idea/`, `.DS_Store`, `README.md`, `LICENSE`, `start-server.sh`.
+
+**En pratique : automatique.** Chaque push sur `main` déclenche la CI GitHub (`.github/workflows/deploy.yml`) qui publie le site à la racine de https://www.retablesdeflandre.fr/ (rsync sur Ionos). La v1 legacy n'est plus déployée.
+
+- `--delete` : ce qui n'est pas dans le dépôt est supprimé du serveur, **sauf `images/`** (protégé, pour garder en ligne les anciens PDF/photos de la v1 encore liés depuis l'extérieur).
+- Cache-busting : la CI ajoute `?v=<commit>` aux JS/CSS de chaque page.
+- `.htaccess` : redirige les anciennes URL de la v1 et l'ancien sous-dossier `/retableFlandreV2/` vers les pages actuelles.
+- Secours manuel : `./deploy.sh` (mot de passe via la variable `IONOS_PASSWORD`).
 
 ---
 

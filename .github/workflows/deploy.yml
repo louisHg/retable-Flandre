@@ -1,4 +1,4 @@
-name: Deploy v2 to Remote Server via SSH
+name: Deploy to Remote Server via SSH
 
 on:
   push:
@@ -35,24 +35,35 @@ jobs:
           done
           grep -q . ~/.ssh/known_hosts
 
-      # La v2 vit dans un SOUS-DOSSIER du site v1 :
-      # https://www.retablesdeflandre.fr/retableFlandreV2/
-      # Le --delete ne s'applique qu'à ce sous-dossier ; la v1 (racine) n'est pas touchée.
+      # Le site est déployé à la RACINE : https://www.retablesdeflandre.fr/
+      # (la v1 legacy est abandonnée, son dépôt n'a plus de CI).
+      # --delete : tout ce qui n'est pas dans le dépôt est supprimé du serveur,
+      # SAUF images/ (règle P = protect) : on garde en ligne les anciens PDF/photos
+      # de la v1, potentiellement liés depuis Facebook, des mails ou Google.
+      # --delete-excluded : les fichiers exclus (dev, git, README…) sont AUSSI
+      # supprimés du serveur ; nettoie les restes de la v1 (.git/, README.md,
+      # composer.json…). images/ reste protégé par la règle P.
+      # L'ancien sous-dossier de préproduction retableFlandreV2/ est supprimé ;
+      # le .htaccess redirige ses URL vers la racine.
       - name: Deploy via rsync over SSH
         run: |
-          rsync -avz --delete \
+          rsync -avz --delete --delete-excluded \
+            --filter 'P /images/***' \
             --exclude '.git/' \
             --exclude '.github/' \
+            --exclude '.idea/' \
+            --exclude '.claude/' \
             --exclude '.DS_Store' \
             --exclude 'README.md' \
             --exclude 'LICENSE' \
             --exclude 'server.js' \
             --exclude 'start-server.sh' \
             --exclude 'deploy.sh' \
+            --exclude 'deploy.bat' \
             -e "ssh -i ~/.ssh/id_rsa" \
-            ./ ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:~/html5up-editorial/retableFlandreV2/
+            ./ ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:~/html5up-editorial/
 
       - name: Fix permissions
         run: |
           ssh -i ~/.ssh/id_rsa ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }} \
-            "chmod -R 755 ~/html5up-editorial/retableFlandreV2"
+            "chmod -R 755 ~/html5up-editorial"

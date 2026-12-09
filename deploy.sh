@@ -1,8 +1,11 @@
 #!/bin/bash
 #
-# Déploiement de la v2 sur Ionos, dans un SOUS-DOSSIER du site v1 :
-#   https://www.retablesdeflandre.fr/retableFlandreV2/
-# La v1 (racine) n'est pas touchée ; le --delete ne s'applique qu'au sous-dossier.
+# Déploiement manuel du site sur Ionos, à la RACINE :
+#   https://www.retablesdeflandre.fr/
+# (normalement fait par la CI GitHub à chaque push sur main ; ce script est un secours)
+# --delete supprime du serveur ce qui n'est pas dans le dépôt, SAUF images/
+# (protégé : anciens PDF/photos de la v1 encore liés depuis l'extérieur).
+# Pas de --delete-excluded ici : avec l'openrsync de macOS il annule la protection.
 #
 # Mot de passe : variable d'environnement IONOS_PASSWORD (secret GitHub / export local).
 # À défaut, repli sur le deploy.sh de la v1 (checkout local uniquement).
@@ -12,7 +15,7 @@ set -euo pipefail
 
 REMOTE_USER="u56684116"
 REMOTE_HOST="home311546021.1and1-data.host"
-REMOTE_DIR="~/html5up-editorial/retableFlandreV2"
+REMOTE_DIR="~/html5up-editorial"
 LOCAL_DIR="$(cd "$(dirname "$0")" && pwd)/"
 
 PASSWORD="${IONOS_PASSWORD:-}"
@@ -24,8 +27,12 @@ if [ -z "$PASSWORD" ]; then
     exit 1
 fi
 
-echo "Déploiement de la v2 vers $REMOTE_HOST:$REMOTE_DIR ..."
+echo "Déploiement vers $REMOTE_HOST:$REMOTE_DIR ..."
 sshpass -p "$PASSWORD" rsync -avz --progress --delete \
+    --filter 'P /images/***' \
+    --exclude '.github/' \
+    --exclude '.claude/' \
+    --exclude 'deploy.bat' \
     --exclude '.git/' \
     --exclude '.idea/' \
     --exclude '.DS_Store' \
@@ -39,4 +46,4 @@ sshpass -p "$PASSWORD" rsync -avz --progress --delete \
 echo "Ajustement des permissions..."
 sshpass -p "$PASSWORD" ssh "$REMOTE_USER@$REMOTE_HOST" "chmod -R 755 $REMOTE_DIR"
 
-echo "Déploiement v2 terminé : https://www.retablesdeflandre.fr/retableFlandreV2/"
+echo "Déploiement terminé : https://www.retablesdeflandre.fr/"
