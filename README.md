@@ -1,4 +1,4 @@
-# Retables de Flandre — Site V2
+# Retables de Flandre
 
 Site associatif statique, **Vue 3 embarqué** (CDN local, aucun build step), Bootstrap 5.
 Pour un nouveau dev qui reprend le projet : tout ce qu'il faut savoir tient dans ce fichier.
