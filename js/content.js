@@ -256,13 +256,16 @@
         { name: 'Bambecque',         image: 'images/previous-image/bambecque.jpg',                    description: "", tags: [], pdf: DEPLIANT_BASE + 'Bambecque.pdf' },
         { name: 'Bavinchove',        image: 'images/2025/Plans_des_eglises/Bavinchove.jpg',           description: "Église Saint-Omer, retable de la Vierge.", tags: ['Saint-Omer'], pdf: DEPLIANT_BASE + 'Bavinchove.pdf' },
         { name: 'Blaringhem',        image: 'images/2025/Plans_des_eglises/Blaringhem.jpg',           description: "", tags: [], pdf: DEPLIANT_BASE + 'Blaringhem.pdf' },
+        { name: 'Boeschepe',         image: 'images/2026/eglises/Boeschepe.jpg',                    description: "Église Saint-Martin, hallekerque au retable central en lambris (1733).", tags: ['Saint-Martin', 'hallekerque', 'lambris'], pdf: DEPLIANT_BASE + 'Boeschepe.pdf' },
         { name: 'Boëseghem',         image: 'images/2025/Plans_des_eglises/Boeseghem.jpg',            description: "", tags: [], pdf: DEPLIANT_BASE + 'Boeseghem.pdf' },
         { name: 'Bollezeele',        image: 'images/2025/Bollezeele.png',                             description: "Église Saint-Wandrille, monument historique au riche mobilier classé.", tags: ['Saint-Wandrille', 'monument historique'], pdf: DEPLIANT_BASE + 'Bollezeele.pdf' },
         { name: 'Borre',             image: 'images/2025/Borre.jpeg',                                 description: "Église Saint-Jean-Baptiste, tour de guet transformée en clocher.", tags: ['Saint-Jean-Baptiste', 'tour de guet'], pdf: DEPLIANT_BASE + 'Borre.pdf' },
         { name: 'Brouckerque',       image: 'images/2025/Plans_des_eglises/Brouckerque.jpg',          description: "", tags: [], pdf: DEPLIANT_BASE + 'Brouckerque.pdf' },
+        { name: 'Craywick',          image: 'images/2026/eglises/Craywick.jpg',                     description: "Église Saint-Gilles, retable du maître-autel venu des Capucins de Bourbourg et retable de saint Gilles.", tags: ['Saint-Gilles', 'Capucins', 'Christ ailé'], pdf: DEPLIANT_BASE + 'Craywick.pdf' },
         { name: 'Crochte',           image: 'images/2025/Plans_des_eglises/Crochte.jpg',              description: "", tags: [], pdf: DEPLIANT_BASE + 'Crochte.pdf' },
         { name: 'Drincham',          image: 'images/2025/Plans_des_eglises/Drincham.jpg',             description: "", tags: [], pdf: DEPLIANT_BASE + 'Drincham.pdf' },
         { name: 'Eecke',             image: 'images/2025/Plans_des_eglises/Eecke.jpg',                description: "", tags: [], pdf: DEPLIANT_BASE + 'Eecke.pdf' },
+        { name: 'Eringhem',          image: 'images/2026/eglises/Eringhem.jpg',                     description: "Église Saint-Matthias, retables de la Vierge et de saint Laurent par Jean-Baptiste Capelle (1704).", tags: ['Saint-Matthias', 'Saint-Laurent', 'Capelle', 'néo-gothique'], pdf: DEPLIANT_BASE + 'Eringhem.pdf' },
         { name: 'Gravelines',        image: 'images/2026/Warhem-Gravelines/Gravelines.jpg',           description: "", tags: [], pdf: DEPLIANT_BASE + 'Gravelines.pdf' },
         { name: 'Hazebrouck',        image: 'images/2025/Plans_des_eglises/Hazebrouck.jpg',           description: "Église Saint-Éloi, retable de la Vierge et retable sud dédié au culte des saints. Chapelle Saint-Jacques : retable Saint-Antoine-de-Padoue.", tags: ['Saint-Éloi', 'Saint-Jacques'], pdf: DEPLIANT_BASE + 'Hazebrouck.pdf' },
         { name: 'Herzeele',          image: 'images/2025/Herzeele.jpeg',                              description: "Notre-Dame-de-l'Assomption, église-halle en briques du XVIᵉ siècle.", tags: ['Notre-Dame', 'église-halle', 'XVIe'], pdf: DEPLIANT_BASE + 'Herzeele.pdf' },
@@ -272,15 +275,20 @@
         { name: 'Ledringhem',        image: 'images/2025/Plans_des_eglises/Ledringhem.jpg',           description: "", tags: [], pdf: DEPLIANT_BASE + 'Ledringhem.pdf' },
         { name: 'Lynde',             image: 'images/2025/Plans_des_eglises/Lynde.jpg',                description: "", tags: [], pdf: DEPLIANT_BASE + 'Lynde.pdf' },
         { name: 'Millam',            image: 'images/2025/Plans_des_eglises/Millam.jpg',               description: "", tags: [], pdf: DEPLIANT_BASE + 'Millam.pdf' },
+        { name: 'Ochtezeele',        image: 'images/2026/eglises/Ochtezeele.jpg',                   description: "Église Saint-Omer, retable central et retables latéraux des XVIIᵉ-XVIIIᵉ siècles.", tags: ['Saint-Omer', 'Mont-Carmel', 'orgue'], pdf: DEPLIANT_BASE + 'Ochtezeele.pdf' },
+        { name: 'Oost-Cappel',       image: 'images/2026/eglises/Oost-Cappel.jpg',                  description: "Église Saint-Nicolas, retable du maître-autel en trompe-l'œil et retable de la Vierge.", tags: ['Saint-Nicolas', 'trompe-l\'œil', 'Vierge'], pdf: DEPLIANT_BASE + 'Oost-Cappel.pdf' },
         { name: 'Oudezeele',         image: 'images/2025/Hondschoote-Oudezeele/Oudezeele1.png',       description: "Église Saint-Jean-Baptiste, retables de la Vierge et Sainte-Anne-Trinitaire.", tags: ['Saint-Jean-Baptiste'], pdf: DEPLIANT_BASE + 'Oudezeele.pdf' },
         { name: 'Pitgam',            image: 'images/2025/Plans_des_eglises/Pitgam.jpg',               description: "Église Saint-Folquin, retable nord du Rosaire.", tags: ['Saint-Folquin', 'Rosaire'], pdf: DEPLIANT_BASE + 'Pitgam.pdf' },
+        { name: 'Renescure',         image: 'images/2026/eglises/Renescure.jpg',                    description: "Église Notre-Dame-de-l'Assomption, maître-autel du XVIIIᵉ siècle et chaire de 1616.", tags: ['Notre-Dame-de-l\'Assomption', 'Rubens', 'chaire'], pdf: DEPLIANT_BASE + 'Renescure.pdf' },
         { name: 'Rexpoëde',          image: 'images/2025/Plans_des_eglises/Rexpoede.jpg',             description: "", tags: [], pdf: DEPLIANT_BASE + 'Rexpoede.pdf' },
         { name: "Saint-Georges-sur-l'Aa", image: 'images/2025/Plans_des_eglises/Saint-Georges-sur-l-Aa.jpg',description: "", tags: [], pdf: DEPLIANT_BASE + "Saint Georges de l'Aa.pdf" },
+        { name: 'Saint-Pierre-Brouck', image: 'images/2026/eglises/Saint-Pierre-Brouck.jpg',        description: "Église Saint-Pierre-aux-Liens, mobilier néogothique de Collesson et pierres tombales remarquables.", tags: ['Saint-Pierre-aux-Liens', 'Saint-Pierrebrouck', 'néogothique', 'pierres tombales'], pdf: DEPLIANT_BASE + 'Saint-Pierre-Brouck.pdf' },
         { name: 'Sercus',            image: 'images/2026/Sercus-Wylder/Sercus.jpg',                   description: "", tags: [], pdf: DEPLIANT_BASE + 'Sercus.pdf' },
         { name: 'Socx',              image: 'images/2025/Plans_des_eglises/Socx.jpg',                 description: "Église Saint-Léger, retables du maître-autel, de la Vierge et Saint-Léger.", tags: ['Saint-Léger'], pdf: DEPLIANT_BASE + 'Socx.pdf' },
         { name: 'Steenbecque',       image: 'images/2025/Plans_des_eglises/Steenbecque.jpg',          description: "Église Saint-Pierre, retable du maître-autel.", tags: ['Saint-Pierre'], pdf: DEPLIANT_BASE + 'Steenbecque.pdf' },
         { name: 'Steene',            image: 'images/2025/Plans_des_eglises/Steene.jpg',               description: "", tags: [], pdf: DEPLIANT_BASE + 'Steene.pdf' },
         { name: 'Steenvoorde',       image: 'images/2025/STEENVOORDE.jpeg',                           description: "Église Saint-Pierre, haute flèche de 92 mètres.", tags: ['Saint-Pierre', 'flèche'], pdf: null },
+        { name: 'Terdeghem',         image: 'images/2026/eglises/Terdeghem.jpg',                    description: "Église Saint-Martin, autels du Mont-Carmel, du Sacré-Cœur et du Saint-Sépulcre.", tags: ['Saint-Martin', 'Pattein', 'chemin de croix'], pdf: DEPLIANT_BASE + 'Terdeghem.pdf' },
         { name: 'Volckerinckhove',   image: 'images/2025/Volckerinckove.JPG',                         description: "Église romane, poutres sculptées et fonts baptismaux remarquables.", tags: ['romane'], pdf: DEPLIANT_BASE + 'Volckerinckhove.pdf' },
         { name: 'Warhem',            image: 'images/2026/Warhem-Gravelines/Warhem.jpg',               description: "Église Notre-Dame-de-l'Assomption, retable du Rosaire.", tags: ['Notre-Dame-de-l\'Assomption', 'Rosaire'], pdf: DEPLIANT_BASE + 'Warhem.pdf' },
         { name: 'Wemaers-Cappel',    image: 'images/previous-image/WEMAERS-Cappel.jpg',               description: "Église Saint-Martin, retable du maître-autel.", tags: ['Saint-Martin'], pdf: DEPLIANT_BASE + 'Wemaers-Cappel.pdf' },
@@ -288,7 +296,9 @@
         { name: 'Winnezeele',        image: 'images/2025/Plans_des_eglises/Winnezeele.jpg',           description: "", tags: [], pdf: DEPLIANT_BASE + 'Winnezeele.pdf' },
         { name: 'Wormhout',          image: 'images/2025/Plans_des_eglises/Wormhout.jpg',             description: "Église Saint-Martin, retable de la Sainte-Famille (XVIIᵉ siècle).", tags: ['Saint-Martin', 'Sainte-Famille', 'XVIIe'], pdf: DEPLIANT_BASE + 'Wormhout.pdf' },
         { name: 'Wulverdinghe',      image: 'images/2025/Wulverdinghe.jpeg',                          description: "Église Saint-Martin, façade romane rare en Flandre maritime.", tags: ['Saint-Martin', 'romane'], pdf: DEPLIANT_BASE + 'Wulverdinghe.pdf' },
-        { name: 'Zegerscappel',      image: 'images/2025/Plans_des_eglises/Zegerscappel.jpg',         description: "Église Saint-Omer, retable de la Vierge.", tags: ['Saint-Omer', 'Vierge'], pdf: DEPLIANT_BASE + 'Zegerscappel.pdf' }
+        { name: 'Wylder',            image: 'images/2026/Sercus-Wylder/Wylder.jpg',                 description: "Église Saint-Martin, retable du maître-autel et mise au tombeau de 1643.", tags: ['Saint-Martin', 'mise au tombeau'], pdf: DEPLIANT_BASE + 'Wylder.pdf' },
+        { name: 'Zegerscappel',      image: 'images/2025/Plans_des_eglises/Zegerscappel.jpg',         description: "Église Saint-Omer, retable de la Vierge.", tags: ['Saint-Omer', 'Vierge'], pdf: DEPLIANT_BASE + 'Zegerscappel.pdf' },
+        { name: 'Zermezeele',        image: 'images/2026/eglises/Zermezeele.jpg',                   description: "Église Saint-Omer, retables de la Vierge, du maître-autel et de saint Jacques (XVIIIᵉ siècle).", tags: ['Saint-Omer', 'Saint-Jacques', 'Wissche'], pdf: DEPLIANT_BASE + 'Zermezeele.pdf' }
     ];
 
     // ===== ACTUALITES (feed unifié — alimente aussi la cloche) =====
@@ -2777,6 +2787,562 @@
                     body: "Réalisées au début du XXᵉ siècle par un vicaire de la paroisse, elles représentent « la hantise de la mort » et sont des copies colorisées de gravures extraites du catéchisme en images de 1908.<br><br>La première : la mort du juste ; la deuxième : la communion des saints ; la troisième : la mort du pécheur."
                 }
             ]
+        },
+        // ----- Dépliants ajoutés en décembre 2026 -----
+        boeschepe: {
+            plan: 'images/eglises-plans/boeschepe.jpg',
+            points: [
+                {
+                    n: 1, x: 50.9, y: 13.9,
+                    title: "Le retable central (1733)",
+                    body: "En lambris, datant de 1733, il présente une architecture à trois pans et englobe les vitraux qui l’éclairent. Il culmine en un élégant cul-de-four orné des monogrammes de la Vierge Marie, de Jésus et de saint Joseph. Le tableau d’autel représente le Sacré-Cœur de Jésus encadré d’une imposante « gloire » rayonnante. L’autel est peint en blanc rehaussé de motifs dorés et comporte une exposition tournante. L’ensemble est soigné comme tout le mobilier de cette église."
+                },
+                {
+                    n: 2, x: 42.8, y: 20.0, spots: [{ x: 59.8, y: 20.0 }],
+                    title: "Les stalles",
+                    body: "Les stalles sont des XVIIIᵉ-XIXᵉ siècles et comportent au nord un médaillon de Pie IX et au sud un médaillon de son prédécesseur Grégoire XVI."
+                },
+                {
+                    n: 3, x: 23.9, y: 20.0,
+                    title: "Le retable nord",
+                    body: "Le retable nord est habituellement en Flandre dédié à la Vierge Marie. Datant du milieu du XVIIIᵉ siècle, il est en bois foncé rehaussé de dorures ; anciennement polychrome, il a été peint vers le milieu du XIXᵉ siècle couleur « chêne foncé ». Le tableau d’autel, l’Assomption de la Vierge Marie, a été réalisé en 1866 par le peintre casselois Alexis Bafcop."
+                },
+                {
+                    n: 4, x: 78.8, y: 20.0,
+                    title: "Le retable sud",
+                    body: "Du même type que celui du nord, teinte chêne foncé rehaussé de dorures. Le tableau d’autel représente une « Charité de saint Martin », copie de qualité d’un tableau peint par Albert Laurens (1870-1934) pour l’église de Follainville-Dennemont. La corniche à ressaut est surmontée d’une statue en bois du XVIIIᵉ siècle représentant saint Hilaire de Poitiers."
+                },
+                {
+                    n: 5, x: 52.0, y: 27.0,
+                    title: "La table de communion",
+                    body: "Courbe en sa partie centrale, elle date de 1756 ; les deux parties latérales, de Gustave Pattein, sculpteur hazebrouckois, datent de 1891. L’ensemble, en chêne foncé, présente une harmonie dans le dessin bien que d’auteurs et d’époques différentes. Les motifs sont bibliques et eucharistiques."
+                },
+                {
+                    n: 6, x: 19.4, y: 34.2, spots: [{ x: 19.4, y: 55.8 }, { x: 82.7, y: 33.0 }, { x: 82.7, y: 50.6 }],
+                    title: "Les quatre confessionnaux",
+                    body: "Les quatre confessionnaux sont de style différent. Ils datent du XVIIIᵉ siècle."
+                },
+                {
+                    n: 7, x: 19.4, y: 46.6,
+                    title: "Le dais de procession",
+                    body: "Il a été acheté à l’église Saint-Jean de Poperinge en 1750 ; sa réalisation est sans doute antérieure."
+                },
+                {
+                    n: 8, x: 25.5, y: 72.6,
+                    title: "Le calvaire",
+                    body: "Au fond de l’église, il comporte un Christ en bois du XVIIIᵉ siècle, la Vierge Marie et Marie-Madeleine."
+                },
+                {
+                    n: 9, x: 70.8, y: 72.5,
+                    title: "Les fonts baptismaux",
+                    body: "En pierre bleue, de style Renaissance, ils sont surmontés d’un couvercle en laiton figurant le baptême du Christ par saint Jean le Baptiste."
+                },
+                {
+                    n: 10, x: 83.0, y: 72.5,
+                    title: "Le monument aux morts",
+                    body: "En pierre bleue assortie aux fonts baptismaux, il est de Maurice Ringot (1881-1951). On peut voir au-dessus du monument une peinture du XVIIᵉ siècle représentant le baptême du Christ dans le Jourdain."
+                },
+                {
+                    n: 11, x: 51.7, y: 73.4,
+                    title: "Le buffet d’orgue",
+                    body: "En bois foncé, rehaussé de décorations dorées, il est de Léonard Croës, du deuxième quart du XIXᵉ siècle. La partie instrumentale actuelle est de la maison Vandoren-Loncke et date de 1933."
+                }
+            ]
+        },
+        craywick: {
+            plan: 'images/eglises-plans/craywick.jpg',
+            points: [
+                {
+                    n: 1, x: 49.0, y: 9.6,
+                    title: "Retable du maître-autel (M.H.)",
+                    body: "Il fut acheté en 1793 et provient du couvent des Capucins de Bourbourg. Ce retable en chêne possède trois travées : saint Antoine de Padoue à gauche, un saint franciscain non identifié à droite. Au centre, le groupe sculpté figure une Vierge à l’Enfant posée sur un globe et un croissant de lune. Au couronnement, un motif de feuilles d’acanthe accompagne le pélican.<br><br>L’autel et les gradins datent du XIXᵉ siècle. Le tabernacle, en chêne, possède une exposition tournante à deux niches. De part et d’autre de l’autel, quatre panneaux représentent les évangélistes.<br><br>Dans la partie gauche, deux bustes reliquaires de sainte Réparate de Florence (sainte légendaire martyrisée à treize ans sous l’empereur Décius) et de saint Jocond (M.H.)."
+                },
+                {
+                    n: 2, x: 78.5, y: 46.0,
+                    title: "Retable de la Vierge",
+                    body: "En pendant avec celui du côté sud, ce retable est entouré de colonnes torses, l’ensemble peint en marron. Une toile en tableau d’autel, intitulée l’Assomption (M.H.), est datée de 1796 et signée Louis de Merseman. Dans le fronton, Dieu le Père est représenté en buste. La statue de la Vierge à l’Enfant date du XVIIIᵉ siècle.<br><br><strong>Les tableaux du transept nord (M.H.)</strong>, qui figurent sur les inventaires du Concordat (1802) : une représentation de la Cène, fin XVIIᵉ - début XVIIIᵉ siècle ; une huile sur toile du XVIIᵉ siècle figurant un calvaire, avec la Vierge, saint Jean et Marie-Madeleine."
+                },
+                {
+                    n: 3, x: 19.9, y: 45.9,
+                    title: "Retable de saint Gilles (M.H.)",
+                    body: "Ce retable d’une seule travée est animé par des ailerons de chaque côté ; il est dédié à saint Gilles, représenté en abbé du XVIIIᵉ siècle. En 1737, les comptes de l’église mentionnent un paiement à Elleboo (?), sculpteur à Bergues, « pour une nouvelle statue de bois faisant la représentation de saint Gilles ».<br><br>Le tableau d’autel, une huile sur bois mise en place après 1990, représente la Déploration, signée De Reverzio, 1616 ; elle remplace une peinture sur bois évoquant une Nativité. Des colonnes torses décorent le tabernacle en chêne. Une statue en plâtre (XIXᵉ) représente saint Gilles en abbé bénédictin.<br><br><strong>Les tableaux du transept sud (M.H.)</strong> : une Adoration des bergers (XVIIIᵉ siècle) ; saint Pierre, représenté avec les clés et le coq associés à son reniement (fin XVIIᵉ ou XVIIIᵉ siècle).<br><br>Les trois retables ont subi un nettoyage et un traitement contre les insectes xylophages."
+                },
+                {
+                    n: 4, x: 82.1, y: 56.7,
+                    title: "Confessionnaux et chaire",
+                    body: "Ils ont été endommagés par des obus tombés sur la nef, lors de la Seconde Guerre mondiale."
+                },
+                {
+                    n: 5, x: 40.0, y: 46.0,
+                    title: "Statue du Christ ailé (M.H.)",
+                    body: "Il s’agit d’un Christ-Séraphin en chêne, daté du XVIIᵉ ou du début du XVIIIᵉ siècle, correspondant à la représentation du Christ à l’origine de la stigmatisation de saint François d’Assise, rapportée par le biographe du saint en 1230."
+                },
+                {
+                    n: 6, x: 32.5, y: 84.1,
+                    title: "Dais de procession (M.H.)",
+                    body: "La date de 1715 est inscrite dans un cartouche, mais il est probablement postérieur. La représentation des quatre évangélistes est visible sur les angles ; il est décoré de miroirs et de coquilles. Il est placé près du porche d’une ancienne chapelle sans ouverture sur l’extérieur."
+                },
+                {
+                    n: 7, x: 76.9, y: 35.2,
+                    title: "La sacristie",
+                    body: "La sacristie a été construite en 1896."
+                }
+            ]
+        },
+        eringhem: {
+            plan: 'images/eglises-plans/eringhem.jpg',
+            points: [
+                {
+                    n: 1, x: 43.0, y: 9.9,
+                    title: "Le maître-autel",
+                    body: "À la fin du XIXᵉ et au début du XXᵉ siècle, il y a eu une forte volonté de remplacer le mobilier existant par du mobilier de style néo-gothique en chêne : maître-autel, clôture du chœur, chaire de vérité, confessionnaux et fonts baptismaux.<br><br>Le maître-autel est en bois peint polychrome. Au niveau de l’antependium, dans la niche centrale, se trouve un bas-relief représentant les disciples d’Emmaüs. Les niches latérales sont occupées par des anges. L’exposition est constituée d’une niche dans laquelle est placée une croix très ouvragée. Le couvrement fait partie intégrante de ce retable : on y distingue le triangle de la Trinité et la colombe du Saint-Esprit."
+                },
+                {
+                    n: 2, x: 12.0, y: 23.1,
+                    title: "Le retable nord (1704)",
+                    body: "Dédié à la Vierge Marie, il a été exécuté par Jean-Baptiste Capelle. Au niveau de la prédelle, les bas-reliefs représentent les évangélistes saint Jean et saint Matthieu. Devant eux, deux statues en bois doré : à gauche sainte Barbe (XVIIᵉ), à droite une Vierge à l’Enfant (XIXᵉ). Une statue en plâtre représentant une Vierge couronnée (XIXᵉ) occupe le centre du retable. Au couronnement, on distingue une niche avec une statue de la Vierge portant une date sur le socle : « 08 déc. 1854 »."
+                },
+                {
+                    n: 3, x: 72.1, y: 23.3,
+                    title: "Le retable sud, dédié à saint Laurent",
+                    body: "Pendant du retable nord, il a été créé par Jean-Baptiste Capelle. Au niveau de la prédelle, les bas-reliefs représentent les évangélistes saint Luc et saint Marc, à la suite du retable nord. Une statue de saint Joseph en plâtre (XIXᵉ) occupe le centre du retable. Au couronnement, dans une niche, se trouve la statue de saint Laurent (début du XVIIIᵉ)."
+                },
+                {
+                    n: 4, x: 42.4, y: 29.1,
+                    title: "La table de communion",
+                    body: "Elle est divisée en trois parties : au centre, elle date du début du XXᵉ siècle ; celle devant le retable sud, probablement d’origine, date du XVIIᵉ siècle ; celle devant le retable nord est du XXᵉ siècle (copie de l’élément situé devant le retable sud)."
+                },
+                {
+                    n: 5, x: 5.8, y: 57.6, spots: [{ x: 78.4, y: 57.5 }],
+                    title: "Les confessionnaux",
+                    body: "Datant du début du XXᵉ siècle, ils font partie du renouvellement du mobilier. La figure du pélican, symbole du Christ qui a donné sa vie pour le monde, occupe le fronton du confessionnal sud. Les instruments de la Passion sont présents sur le fronton du confessionnal nord."
+                },
+                {
+                    n: 6, x: 33.3, y: 72.6,
+                    title: "La chaire de vérité",
+                    body: "Imposante, elle a été remplacée au début du XXᵉ siècle. La cuve est de plan hexagonal. Les figures des évangélistes sont représentées sur les panneaux de la cuve, tandis que des saints fondateurs d’ordres religieux figurent sur les angles. L’abat-voix à trois étages, de taille impressionnante, est surmonté d’une croix."
+                },
+                {
+                    n: 7, x: 64.5, y: 96.6,
+                    title: "Les fonts baptismaux",
+                    body: "La cuve baptismale est en pierre noire polie. Le couvercle de style néo-gothique date du début du XXᵉ siècle."
+                }
+            ]
+        },
+        ochtezeele: {
+            plan: 'images/eglises-plans/ochtezeele.jpg',
+            points: [
+                {
+                    n: 1, x: 46.3, y: 12.8,
+                    title: "Retable central",
+                    body: "Retable à une seule travée, encadré par deux colonnes à chapiteaux composites. Le tableau central « Résurrection du Christ » est d’Albert Gysel (Dunkerque, 1900). Au sommet, une niche abrite saint Omer, patron de la paroisse.<br><br>Le retable est séparé du maître-autel (deuxième moitié du XIXᵉ siècle) par un espace. Une exposition tournante surmonte ce meuble de chêne. Sur la cuve de l’autel figure l’Agneau couché sur le livre aux sept sceaux. Le tabernacle est de Binet, d’Arnèke. De part et d’autre se trouvent des anges adorateurs (1761)."
+                },
+                {
+                    n: 2, label: '2.1', x: 22.8, y: 14.8,
+                    title: "Retable latéral nord (fin XVIIᵉ - XVIIIᵉ)",
+                    body: "Retables latéraux à une seule travée avec ailerons latéraux, en bois peint en faux marbre ; l’autel et le tabernacle datent du XIXᵉ siècle.<br><br>Au nord, le tableau d’autel d’origine (Dominique avec Catherine de Sienne et le rosaire) a été remplacé par une statue mariale (vers 1893, lors de l’établissement de la confrérie du Rosaire) : la Vierge du Mont-Carmel, couronnée, debout sur un croissant de lune. À ses côtés, l’enfant Jésus se tient debout sur un globe vers lequel se dresse le serpent de l’hérésie et de la tentation. Il tend un scapulaire à Simon Stock, fondateur de l’ordre du Mont-Carmel. Au sommet, une Assomption devant une niche avec angelots, rayons, guirlandes de fleurs."
+                },
+                {
+                    n: 2, label: '2.2', x: 73.3, y: 13.9,
+                    title: "Retable latéral sud (fin XVIIᵉ - XVIIIᵉ)",
+                    body: "Au sud : le Sacré-Cœur entouré de deux archanges, Michel, avec une épée terrassant le dragon, et Raphaël. Il a remplacé le tableau de saint Nicolas intercédant pour sauver des marins d’un naufrage, aujourd’hui placé dans le bas-côté. Dans la niche du couronnement, on retrouve le saint tenant dans la main gauche la bourse avec laquelle il dota trois jeunes filles."
+                },
+                {
+                    n: 2, label: '2.3', x: 26.5, y: 27.6, spots: [{ x: 54.8, y: 27.3 }],
+                    title: "Retables adossés aux piliers de la croisée",
+                    body: "Ils datent de 1730-1750 et se répondent visuellement."
+                },
+                {
+                    n: 3, x: 22.3, y: 83.3,
+                    title: "Les fonts baptismaux (XVIIIᵉ siècle)",
+                    body: "Cuve en marbre coiffée d’un couvercle en bois. Sur le mur nord, un calvaire avec un ange au calice."
+                },
+                {
+                    n: 4, x: 30.9, y: 18.7,
+                    title: "Le banc des marguilliers",
+                    body: "C’est là que se tenaient les membres de la fabrique (gestionnaires de la paroisse)."
+                },
+                {
+                    n: 5, x: 47.0, y: 20.4,
+                    title: "La table de communion (M.H.), 1722",
+                    body: "En chêne, peinte faux bois, avec rehauts de peinture dorée. Les panneaux sont sculptés en rapport avec l’iconographie du retable devant lequel ils se trouvent : une Assomption - l’Agneau et le calice - saint Nicolas."
+                },
+                {
+                    n: 6, x: 76.8, y: 45.2,
+                    title: "La chaire de vérité (fin XVIIᵉ - XVIIIᵉ)",
+                    body: "Déplacée dans l’abside sud. Sur le panneau central, le Christ est entouré des évangélistes."
+                },
+                {
+                    n: 7, x: 18.6, y: 55.4,
+                    title: "Les confessionnaux",
+                    body: "Sur le fronton du confessionnal nord figurent la colombe du Saint-Esprit et saint Pierre en buste.<br><br>Sur celui du côté sud, un phylactère porte la date de 1865. Au fronton, une couronne d’épines et un cœur enflammé évoquent la souffrance du Christ pour les hommes ; sur la porte : une balance."
+                },
+                {
+                    n: 8, x: 46.6, y: 78.5,
+                    title: "L’orgue (M.H.)",
+                    body: "Remanié par les frères Neuville (Rexpoëde) en 1889, puis par Germain (Lille) en 1899.<br><br>Le buffet, la tribune et le garde-corps datent du premier tiers du XIXᵉ siècle. À remarquer, les portes cintrées. Les jouées très développées portent une ornementation d’instruments de musique à laquelle font écho des statues d’anges musiciens."
+                },
+                {
+                    n: 9, label: '9.1', x: 40.0, y: 7.7,
+                    title: "Vitrail de l’abside : Omer baptise le fils du seigneur de Quernes",
+                    body: "Les vitraux de l’abside (don de familles locales, 1954, atelier Ch. Vilmant – Lambersart) relatent des épisodes de la vie de saint Omer. Ici, Omer baptise et rend la vue au fils aveugle du seigneur de Quernes."
+                },
+                {
+                    n: 9, label: '9.2', x: 52.1, y: 7.7,
+                    title: "Vitrail de l’abside : Omer au chevet de saint Vaast",
+                    body: "Omer au chevet de la dépouille de saint Vaast (atelier Ch. Vilmant – Lambersart, 1954)."
+                },
+                {
+                    n: 9, label: '9.3', x: 28.0, y: 88.4,
+                    title: "Vitrail : Rémi baptise Clovis",
+                    body: "Au-dessus des fonts baptismaux (atelier Koch – 1905) : Rémi baptise Clovis, événement fondateur de la royauté française de droit divin."
+                },
+                {
+                    n: 9, label: '9.4', x: 75.7, y: 7.8,
+                    title: "Tympan de verrière : l’Annonciation (XVIᵉ)",
+                    body: "Dans l’abside sud subsiste le tympan d’une verrière. Le remplage est formé par un réseau gothique flamboyant, dans lequel est insérée une Annonciation (XVIᵉ). La partie inférieure de la baie a été occultée en 1776. Serait-ce la date de la construction de l’ancienne sacristie ?"
+                },
+                {
+                    n: 10, x: 23.2, y: 39.6,
+                    title: "Le chemin de croix",
+                    body: "Le chemin de croix est peint sur toile, du XIXᵉ siècle."
+                }
+            ]
+        },
+        'oost-cappel': {
+            plan: 'images/eglises-plans/oost-cappel.jpg',
+            points: [
+                {
+                    n: 1, x: 57.2, y: 9.1,
+                    title: "Le retable du maître-autel",
+                    body: "Situé dans le vaisseau sud, l’ensemble maître-autel, tabernacle, exposition date de la fin du XVIIIᵉ - début du XIXᵉ siècle. Les gradins sont plus récents. Sur la face pleine de l’exposition tournante, le décor essentiellement rocaille rappelle l’alliance de Dieu avec son peuple. Le retable en trompe-l’œil, épousant les trois pans de l’abside, est un décor en faux marbre. Le tableau d’autel représente saint Nicolas ; il est signé Sifantus Maes en 1856.<br><br>Dans le cul-de-four, le décor en stuc représente, au centre, l’Agneau sur le livre aux sept sceaux."
+                },
+                {
+                    n: 2, x: 26.0, y: 15.6,
+                    title: "Retable de la Vierge",
+                    body: "Ensemble cohérent du XIXᵉ siècle. Architecture (pilastres cannelés) et décor en stuc de style néoclassique ; polychromie de faux marbres. En médaillon, au centre, un beau relief représente la Vierge à l’Enfant et deux saints non identifiés. Statues de la fin du XIXᵉ ou du début du XXᵉ siècle : Vierge de Lourdes, sainte Anne et la Vierge, saint Joachim. À proximité, un buste de saint Nicolas du XIXᵉ siècle."
+                },
+                {
+                    n: 3, x: 19.2, y: 44.8,
+                    title: "Petit autel-retable de Catherine d’Alexandrie",
+                    body: "XIXᵉ ou début du XXᵉ siècle. À proximité, une statue de sainte Marguerite-Marie Alacoque, béatifiée en 1864, religieuse visitandine à Paray-le-Monial qui fut favorisée par des apparitions du Sacré-Cœur, dont la statue est également présente."
+                },
+                {
+                    n: 4, x: 57.2, y: 15.7,
+                    title: "Table de communion",
+                    body: "En fer forgé et laiton repoussé. En médaillons : les évangélistes, la manne, les pains de proposition…"
+                },
+                {
+                    n: 5, x: 68.2, y: 12.0,
+                    title: "Lambris de chœur et stalles",
+                    body: "De la fin du XIXᵉ ou du début du XXᵉ siècle, intégrant les stalles de la première moitié du XIXᵉ, complétées par des dosserets de la fin du XIXᵉ siècle."
+                },
+                {
+                    n: 6, x: 20.2, y: 62.0,
+                    title: "Le confessionnal",
+                    body: "Le confessionnal, portant sur le tympan un relief représentant le Christ et la femme adultère, proviendrait de l’église d’Hondschoote (1737). Il est parfaitement inséré dans la boiserie."
+                },
+                {
+                    n: 7, x: 70.0, y: 44.3,
+                    title: "Chaire à prêcher",
+                    body: "En chêne, de la deuxième moitié du XIXᵉ siècle. Sur les deux panneaux de la cuve, saint Nicolas et saint Pierre ; sur la porte : saint Paul ; sur le dorsal : le Bon Pasteur."
+                },
+                {
+                    n: 8, x: 27.5, y: 90.6,
+                    title: "Fonts baptismaux",
+                    body: "Les fonts baptismaux datent de la première moitié du XIXᵉ siècle et sont de style néoclassique. Les boiseries et la clôture datent d’après 1840."
+                },
+                {
+                    n: 9, x: 65.0, y: 90.6,
+                    title: "Tribune, buffet d’orgue et orgue",
+                    body: "Le buffet porte le millésime 1827. La partie instrumentale n’existe plus."
+                }
+            ]
+        },
+        renescure: {
+            plan: 'images/eglises-plans/renescure.jpg',
+            points: [
+                {
+                    n: 1, x: 66.8, y: 14.5,
+                    title: "Le maître-autel (M.H.)",
+                    body: "Cet autel (XVIIIᵉ siècle) est offert par le seigneur Taverne de Renescure. Jusqu’au concile Vatican II, il était le maître-autel. Une niche abrite, dédicace de l’église, une Vierge de l’Assomption, avec à ses pieds une nuée d’angelots. L’emmarchement en marbre de Marquise a été renouvelé en 1930. Sur le sarcophage de l’autel, peint en blanc, l’Agneau portant la croix est représenté sur le livre aux sept sceaux de l’Apocalypse. Au-dessus, sur la porte du tabernacle : une représentation naïve du repas d’Emmaüs. L’exposition est encadrée d’anges adorateurs et de cornes d’abondance. Le tout est surmonté d’un Christ en croix avec, à ses pieds, le pélican nourrissant ses petits, symbole de sacrifice."
+                },
+                {
+                    n: 2, x: 38.3, y: 14.3,
+                    title: "L’autel secondaire",
+                    body: "L’autel secondaire a été aménagé en 1969 ; il est très sobre, dominé par un Christ en croix. Il provient de l’ancienne chapelle dédiée à saint Maur. Sur la cuve de bois peint, dans un cartouche décoré d’or, bordé de coquilles, figurent les pains de proposition."
+                },
+                {
+                    n: 3, x: 31.0, y: 38.6,
+                    title: "Les lambris",
+                    body: "Les lambris de la nef, en bois de chêne, ont été fabriqués en 1873, semblables à quelques panneaux échappés à la destruction révolutionnaire de 1793. Ils sont décorés d’un motif géométrique de résille et de fleurs stylisées. Ceux du chœur, avec un motif de coquille doré, datent du XVIIIᵉ siècle (M.H.)."
+                },
+                {
+                    n: 4, x: 74.0, y: 44.9,
+                    title: "La chaire de vérité (M.H.)",
+                    body: "Acquise en 1831, elle provient de l’église Notre-Dame de Poperinge et date de 1616. Les trois statues représentent les vertus théologales : l’Espérance, la Foi, la Charité."
+                },
+                {
+                    n: 5, x: 38.3, y: 28.6, spots: [{ x: 66.8, y: 28.6 }],
+                    title: "La table de communion",
+                    body: "Cadeau de l’abbé Kerckhove en 1878 ; quelques médaillons ont été ciselés par l’atelier Buisine (Lille)."
+                },
+                {
+                    n: 6, x: 37.5, y: 69.4,
+                    title: "L’orgue",
+                    body: "L’orgue, remplacé en mai 1909, a été commandé à M. Mutin, successeur de M. Cavaillé-Coll (Paris).<br><br>La balustrade (œuvre de Chifflart, de Saint-Omer) a été récupérée et replacée lors du retournement de l’église au début du XXᵉ siècle. Il s’agit d’une suite de panneaux concaves et convexes, sculptés, évidés, aux motifs d’instruments de musique, de feuilles et de coquilles."
+                },
+                {
+                    n: 7, x: 73.1, y: 90.0,
+                    title: "Grille de la chapelle et fonts baptismaux (M.H.)",
+                    body: "Les fonts baptismaux datent du milieu du XIXᵉ siècle. Réalisés à l’origine en marbre noir avec un couvercle de cuivre, ils sont partiellement dérobés à la vue par une grille de fer forgé, munie de deux médaillons (Leverd-Barrois, de Saint-Omer)."
+                },
+                {
+                    n: 8, label: '8-1', x: 50.9, y: 79.0,
+                    title: "Statue : Notre-Dame des Sept-Douleurs",
+                    body: "À l’entrée de l’église, Notre-Dame des Sept-Douleurs."
+                },
+                {
+                    n: 8, label: '8-2', x: 50.9, y: 23.8,
+                    title: "Statue : saint Maur de Glanfeuil",
+                    body: "À proximité du chœur, saint Maur de Glanfeuil, patron secondaire de la paroisse, dont le culte dans ces lieux était déjà connu au cours du XVIIᵉ siècle."
+                },
+                {
+                    n: 9, label: '9-1', x: 61.8, y: 90.4,
+                    title: "« Martyre de saint Laurent » (M.H.)",
+                    body: "Peinture d’Alphonse Colas, 1842."
+                },
+                {
+                    n: 9, label: '9-2', x: 51.2, y: 88.0,
+                    title: "Tableau de la Trinité et des Trinitaires (M.H.)",
+                    body: "Tableau en l’honneur de la Trinité et de l’ordre des Trinitaires, fin du XVIIᵉ siècle. Les Trinitaires appartiennent à un ordre religieux créé pour la rédemption des captifs."
+                },
+                {
+                    n: 9, label: '9-3', x: 72.7, y: 57.6,
+                    title: "« L’Assomption » (M.H.)",
+                    body: "Schelte Adams Bolswert, début du XVIIIᵉ siècle. Ce tableau est inspiré d’une peinture de Rubens."
+                },
+                {
+                    n: 9, label: '9-4', x: 30.7, y: 57.6,
+                    title: "« L’Éducation de la Vierge » (M.H.)",
+                    body: "Paul Pontius, élève de Rubens, 1618. Ce tableau est inspiré d’une peinture de Rubens."
+                },
+                {
+                    n: 10, x: 43.1, y: 75.1,
+                    title: "Le « Calvaire Deboudt »",
+                    body: "Sous la tour est placé le « Calvaire Deboudt » : Christ en croix, en bois polychrome, inventorié en 1980."
+                },
+                {
+                    n: 11, x: 42.6, y: 92.6,
+                    title: "Pierre tombale d’un greffier",
+                    body: "Sous le porche d’entrée de gauche, une pierre tombale en marbre blanc d’un greffier de Renescure (XVIIIᵉ siècle), rédigée en flamand. Restaurée par l’association « EUVO »."
+                }
+            ]
+        },
+        'saint-pierre-brouck': {
+            plan: 'images/eglises-plans/saint-pierre-brouck.jpg',
+            points: [
+                {
+                    n: 1, x: 48.8, y: 27.3,
+                    title: "Le maître-autel",
+                    body: "En bois peint blanc et doré, bel ensemble du XIXᵉ siècle, dans la continuité de ce qui se faisait au XVIIIᵉ. L’autel est surmonté d’un tabernacle et d’une exposition devant laquelle s’inclinent deux anges adorateurs.<br><br>L’essentiel de l’ameublement liturgique est constitué des réalisations de l’atelier du sculpteur Alexandre-Clermont Collesson (1829-1896), installé à Wormhout. Il s’agit d’un ensemble néogothique soigné, en chêne avec quelques rehauts de dorure, caractéristique du mobilier religieux de la deuxième moitié du XIXᵉ siècle."
+                },
+                {
+                    n: 2, x: 37.3, y: 35.1, spots: [{ x: 61.5, y: 35.1 }],
+                    title: "Les stalles",
+                    body: "Elles font partie de l’ameublement néogothique de la deuxième moitié du XIXᵉ siècle."
+                },
+                {
+                    n: 3, x: 38.0, y: 29.5,
+                    title: "Les panneaux de l’ancienne chaire",
+                    body: "Remontés dans le chœur, ils portent les représentations sculptées des quatre évangélistes. Les éléments de la table de communion sont aussi actuellement utilisés comme panneaux muraux."
+                },
+                {
+                    n: 4, x: 18.4, y: 46.3, spots: [{ x: 79.9, y: 46.3 }],
+                    title: "Les retables latéraux",
+                    body: "Ils sont dédiés, au nord à Notre-Dame de Lourdes, au sud à saint Joseph."
+                },
+                {
+                    n: 5, x: 17.1, y: 62.2, spots: [{ x: 81.6, y: 62.2 }],
+                    title: "Les confessionnaux",
+                    body: "Ils font partie de l’ameublement néogothique de la deuxième moitié du XIXᵉ siècle."
+                },
+                {
+                    n: 6, x: 22.1, y: 87.0,
+                    title: "Les fonts baptismaux",
+                    body: "La cuve des fonts baptismaux, en pierre de Soignies, date du XVIᵉ siècle."
+                },
+                {
+                    n: 7, x: 77.6, y: 78.5,
+                    title: "Tableau « le Coup de lance »",
+                    body: "D’après une œuvre de Rubens (1619-1620) conservée à Anvers, très connue et copiée dès le XVIIᵉ siècle grâce à la gravure qu’en fit Boëtius Adams Bolswert en 1631. De nombreuses versions en ont été faites jusqu’au XIXᵉ siècle."
+                },
+                {
+                    n: 8, x: 80.8, y: 53.6,
+                    title: "Pierre tombale d’Alexandre Timacker",
+                    body: "L’église renferme une collection remarquable de pierres tombales restaurées et soigneusement réinsérées le long des murs.<br><br>Celle d’Alexandre Timacker, curé de la paroisse de 1360 à 1400, dont l’inscription est en flamand, représente le prêtre sous un très bel encadrement de style gothique flamboyant, les mains jointes, dans une attitude de prière confiante avec son calice, insigne de sa charge."
+                },
+                {
+                    n: 9, x: 16.9, y: 52.8,
+                    title: "Pierre tombale d’Ernoul II, seigneur de Weez",
+                    body: "Chambellan du roi de France Charles VI, décédé en 1418, il est représenté avec son épouse à ses côtés."
+                },
+                {
+                    n: 10, x: 17.3, y: 71.2,
+                    title: "Pierre tombale de Georges de Weez",
+                    body: "Fils du précédent, seigneur de Weez, décédé en 1452 ; sa représentation est quasi identique."
+                }
+            ]
+        },
+        terdeghem: {
+            plan: 'images/eglises-plans/terdeghem.jpg',
+            points: [
+                {
+                    n: 1, x: 54.3, y: 11.5,
+                    title: "Le chœur",
+                    body: "Éclairé de cinq vitraux figuratifs sortis de l’atelier de Jean-Baptiste Capronnier, de Bruxelles, en 1884, il est centré sur l’autel néo-gothique, orné de statues des Pères de l’Église, sous le vitrail de saint Martin, et d’un panneau devant l’autel représentant les pèlerins d’Emmaüs. Cet ensemble est dû à l’atelier de Constant Pattein d’Hazebrouck, collaborant ici avec Louis Bellis. Les stalles sont du même atelier. Sur la porte de sacristie sont encore visibles des traces de coups portés lors des « inventaires » de 1906. Une frise citant Jean 6, 46-51, court le long des murs."
+                },
+                {
+                    n: 2, x: 28.9, y: 21.1,
+                    title: "L’autel Notre-Dame-du-Mont-Carmel (XIXᵉ)",
+                    body: "Sainte Barbe et sainte Germaine de Pibrac (patronne de la Jeunesse Agricole Chrétienne Féminine) encadrent Notre-Dame, dont l’enfant porte le scapulaire. La frise évoque le passage de l’Ancien au Nouveau Testament et annonce Marie."
+                },
+                {
+                    n: 3, x: 79.5, y: 21.1,
+                    title: "L’autel du Sacré-Cœur",
+                    body: "Saint Joseph et saint Isidore, patron des laboureurs, entourent le Sacré-Cœur. La frise évoque la Cène puis la Passion. L’autel, droit, est à pattes de lion (XIXᵉ). Le reliquaire de saint Martin figurait à l’inventaire de 1844."
+                },
+                {
+                    n: 4, x: 53.6, y: 25.6,
+                    title: "La table de communion (M.H.)",
+                    body: "On a réutilisé, au XIXᵉ siècle, de très beaux panneaux du XVIIIᵉ siècle, placés dans les parties courbes. Quatre médaillons représentent des scènes tirées de la vie du Christ : l’adoration des bergers, le lavement des pieds, la crucifixion, l’ascension."
+                },
+                {
+                    n: 5, x: 44.9, y: 45.9,
+                    title: "La chaire",
+                    body: "Ressemblant à celle de Bambecque qui date de 1732, elle a été installée en 1865 (date portée sur l’abat-voix). Le panneau central évoque le Christ-Roi ; les autres, la vie de saint Jean-Baptiste prêchant, Salomé apportant à Hérode la tête de Jean-Baptiste et la méditation du saint. En alternance avec les panneaux, les vertus cardinales : Force, Prudence, Justice, Tempérance."
+                },
+                {
+                    n: 6, x: 44.3, y: 29.8, spots: [{ x: 64.7, y: 29.8 }],
+                    title: "Les statues",
+                    body: "Femmes d’un côté, hommes de l’autre, elles ont été choisies suivant les préoccupations d’un monde rural et l’histoire du XVIIIᵉ au XXᵉ siècle. Une neuvaine à sainte Apolline a longtemps eu lieu dans la paroisse."
+                },
+                {
+                    n: 7, x: 22.4, y: 41.7, spots: [{ x: 85.0, y: 42.5 }],
+                    title: "Les confessionnaux",
+                    body: "Les confessionnaux proviennent de l’atelier Pattein (XIXᵉ siècle)."
+                },
+                {
+                    n: 8, x: 75.2, y: 65.9,
+                    title: "L’autel du Saint-Sépulcre",
+                    body: "Saint Maurice veille un Christ gisant. Un autel-tombeau (XVIIIᵉ) surélevé fait face à un paysage de Jérusalem peint. Sur les murs se dressent les deux pierres tombales des seigneurs Jacob Van Hoorn et Jean Hanneron et sa femme (XVIᵉ siècle)."
+                },
+                {
+                    n: 9, x: 67.2, y: 72.8,
+                    title: "Les fonts baptismaux",
+                    body: "À potence tournante, ils sont en marbre (XVIIIᵉ siècle)."
+                },
+                {
+                    n: 10, x: 33.6, y: 66.0,
+                    title: "L’autel de la Vierge de Lourdes",
+                    body: "Il s’agit d’une reconstitution de ce lieu de pèlerinage. La pierre tombale d’un seigneur, dressée, est devenue indéchiffrable."
+                },
+                {
+                    n: 11, x: 52.4, y: 70.9,
+                    title: "Les orgues",
+                    body: "Ils ont été réalisés par Neuville, facteur d’orgue de Rexpoëde, et Collesson, sculpteur de Wormhout (1887)."
+                },
+                {
+                    n: 12, x: 21.9, y: 73.5,
+                    title: "Le chemin de croix",
+                    body: "Ce remarquable chemin de croix est l’original, en stuc, de celui que le sculpteur bruxellois Pierre Puyenbrouck réalisa en marbre de Carrare pour la cathédrale Sainte-Gudule à Bruxelles. Il fut encadré par Gustave Pattein et peint par Henri Cleenwerck (1885)."
+                }
+            ]
+        },
+        wylder: {
+            plan: 'images/eglises-plans/wylder.jpg',
+            points: [
+                {
+                    n: 1, x: 49.9, y: 6.8,
+                    title: "Retable du maître-autel",
+                    body: "L’ensemble du mobilier date d’après 1831.<br><br>Le retable plat en sapin, réalisé par Bocket, menuisier à Steenvoorde, épouse le fond de l’abside. Il comporte une seule travée encadrée de pilastres jumelés. La figure de saint Martin en buste est comprise dans le tympan du fronton couronnant le retable. Une inscription en flamand, concernant le donateur, est tracée à la peinture dorée sur un panneau oblong. Le tableau d’autel est constitué par une toile peinte représentant la Charité de saint Martin ; aux pieds des pilastres, des anges adorateurs sont peints sur le bois. Les évangélistes, traités en bas-relief, ornent la prédelle. La figure de l’Agneau mystique couché sur le livre des sept sceaux est représentée au centre, devant l’autel. La face antérieure galbée du tabernacle est ornée d’un calice posé sur des nuées. L’exposition tournante possède trois niches aux décors différents ; elle est sommée d’une statue du Christ en croix. Le triangle trinitaire orne le dôme couronnant l’exposition."
+                },
+                {
+                    n: 2, x: 51.1, y: 21.3,
+                    title: "Autel face aux fidèles",
+                    body: "Les changements apportés par la liturgie du concile Vatican II ont conduit à modifier le chœur : les pupitres des stalles et la table de communion ont été enlevés, pour laisser place à un autel. Sous la table d’autel se trouve une mise au tombeau en bois sculpté d’un seul bloc, datant de 1643. Les personnages sont vêtus comme au XVIIᵉ siècle : au premier plan, le Christ, Joseph d’Arimathie, Marie mère de Jésus et Marie-Madeleine ; au second, Jean le disciple et deux saintes femmes ; et au pied, Nicodème. Cet autel vient peut-être de l’ancienne église ; en haut à gauche, on y trouve les armoiries de Gervin Ryckewart, abbé de Saint-Winoc de 1723 à 1751, et à droite celles de l’abbaye Saint-Winoc de Bergues."
+                },
+                {
+                    n: 3, x: 20.7, y: 24.5,
+                    title: "Retable latéral nord — la Vierge",
+                    body: "L’ensemble du chœur est orné de lambris peints faux bois pour l’abside centrale et de deux lambris peints faux marbre blanc veiné pour les travées latérales. Ceux-ci forment deux retables non architecturés : côté nord, consacré à la Vierge, et au sud, à saint Joseph. La structure est en sapin avec des décors en bas-relief, doré à la poudre : palmettes, fleurons, denticules, chute végétale, entrelacs, feuilles d’acanthe, pampres. Chaque autel des retables est peint faux bois.<br><br>Au retable nord, une copie inversée de Jean-Baptiste Jouvenet, signée mais non datée : « Simon Stock recevant le scapulaire des mains de la Vierge »."
+                },
+                {
+                    n: 4, x: 80.4, y: 24.4,
+                    title: "Retable latéral sud — saint Joseph",
+                    body: "Pendant du retable nord, en lambris peint faux marbre blanc veiné, aux décors en bas-relief dorés à la poudre.<br><br>Au retable sud, une « Descente de croix », tableau peint en 1841 par Sifantus Maes."
+                },
+                {
+                    n: 5, x: 18.9, y: 51.0,
+                    title: "Le confessionnal",
+                    body: "En sapin vernis coloré, dont les décors sont dorés à la poudre, il est illustré d’un bas-relief « le Bon Pasteur ». Une inscription en flamand : « Le bon pasteur donnera volontiers sa vie pour ses agneaux » ; le chronogramme indique la date de sa construction : 1831. L’autre inscription est relative aux donateurs.<br><br>Au-dessus, un tableau représentant « le mariage mystique de sainte Catherine ». Copie d’une œuvre de Cornélis De Vos ?"
+                },
+                {
+                    n: 6, x: 81.6, y: 51.0,
+                    title: "Chaire à prêcher (XIXᵉ siècle)",
+                    body: "La cuve en sapin vernis repose sur un pied en chêne ; un escalier droit permet d’y accéder, la rampe est en fonte. Les quatre évangélistes sont représentés sur les panneaux de la cuve, saint Martin sur la porte, le Bon Pasteur et le triangle trinitaire sur le dorsal et la colombe de l’Esprit-Saint sur l’abat-voix."
+                },
+                {
+                    n: 7, x: 49.6, y: 79.1,
+                    title: "Tribune, buffet d’orgue et orgue",
+                    body: "Le grand buffet comporte trois tourelles, deux plates-faces et un positif de dos muet à deux tourelles et une plate-face. Il repose sur une tribune de plan chantourné, accrochée aux piliers supportant la tour-clocher. Des décors d’instruments de musique ont été rapportés sur les panneaux du garde-corps de la tribune.<br><br>Le buffet et la tribune ont été exécutés par Pollet, menuisier à Cassel, et mis en place en 1855. La partie instrumentale a été réalisée en 1856-1857 par Charles-Louis Neuville, facteur d’orgue à Rexpoëde. L’inauguration a eu lieu en 1857."
+                }
+            ]
+        },
+        zermezeele: {
+            plan: 'images/eglises-plans/zermezeele.jpg',
+            points: [
+                {
+                    n: 1, x: 25.2, y: 27.4,
+                    title: "Le retable de la Vierge (1740-1760) (M.H.)",
+                    body: "Deux colonnes rondes pleines, architecturées, en peinture faux marbre avec surpeint doré, encadrent une niche à pans et en cul-de-four de fabrication du XXᵉ siècle. Une Vierge en plâtre, de facture moderne, occupe l’intérieur de la niche. L’ensemble est surmonté d’un fronton. Dans le tympan figure la colombe du Saint-Esprit."
+                },
+                {
+                    n: 2, x: 48.1, y: 20.3,
+                    title: "Le retable du maître-autel (1720-1740) (M.H.)",
+                    body: "Deux colonnes torses à chapiteaux composites encadrent une travée médiane occupée par une toile peinte représentant l’Ascension du Christ. Un large fronton à volutes supporte le couronnement. Une statue de saint Omer repose sur un socle orné d’un cartouche portant la date de 1871, pouvant correspondre à une restauration du retable. Des grappes de raisin, fruits, feuillages encadrent la niche. Assis sur le sommet des volutes, deux angelots en bois sculpté tiennent un rameau. Au-dessus des nuages et derrière la tête de saint Omer, une coquille de style Louis XV en bois sculpté. La porte du tabernacle est en cuivre ; elle est encadrée par deux ailerons en bois sculpté avec tête d’ange ailé. Sous la corniche, deux paniers fleuris. Le couvrement du chœur (M.H.) est en lambris à caissons (XVIIIᵉ)."
+                },
+                {
+                    n: 3, x: 66.8, y: 41.9,
+                    title: "La chapelle de la Wissche",
+                    body: "Élevée entre 1425 et 1429 par Marie d’Ochtezeele à la mémoire de son époux François de Wissche et de leur lignée, elle abrite leur dalle funéraire et celle d’Ogier de Wachter, mort en 1527. De fausses baies polylobées allègent les deux murs pleins. Deux palmiers habillent les poinçons des entraits."
+                },
+                {
+                    n: 4, x: 74.6, y: 28.6,
+                    title: "Retable de saint Jacques (1740-1760) (M.H.)",
+                    body: "Deux colonnes décalées encadrent un tableau d’autel du XIXᵉ siècle représentant saint Jacques en habit de pèlerin. La date de 1868 est portée sur le phylactère. Figure aussi le blason des seigneurs de Wissche d’Hondeghem."
+                },
+                {
+                    n: 5, x: 74.6, y: 35.9,
+                    title: "Lustre en bois doré (M.H.)",
+                    body: "Lustre en bois doré de la deuxième moitié du XVIIᵉ siècle, classé monument historique."
+                },
+                {
+                    n: 6, x: 79.1, y: 49.9,
+                    title: "Tableaux",
+                    body: "Le Couronnement de la Vierge, daté de la deuxième moitié du XVIᵉ siècle (M.H.).<br><br>Quatre médaillons : huile sur cuivre d’Alexis Bafcop, aux effigies des saints Pierre et Paul, de Louis IX et de Charles le Bon, comte de Flandre, assassiné en 1127 et béatifié par Léon XIII en 1883.<br><br>De part et d’autre du chœur, deux huiles sur toile, un Portement de croix et une Vierge de douleur, de facture récente."
+                },
+                {
+                    n: 7, x: 21.9, y: 49.3, spots: [{ x: 85.4, y: 30.8 }],
+                    title: "Kranz de procession",
+                    body: "En bois doré, couronné : l’un avec une statue de sainte Barbe en bois doré du XVIIIᵉ siècle (M.H.), l’autre avec une statue de la Vierge à l’Enfant."
+                },
+                {
+                    n: 8, x: 42.8, y: 78.7,
+                    title: "Le buffet d’orgue et l’instrument (M.H.), 1856",
+                    body: "Buffet de Léonard Cröes, instrument d’Auguste Renard. Le garde-corps de la tribune alterne panneaux convexes ajourés de rinceaux et panneaux plats ornés de trophées d’instruments de musique. L’instrument est hors service."
+                }
+            ]
         }
         // Quaedypre : pas de plan interactif (volontairement).
     };
@@ -2799,7 +3365,7 @@
     //
     const bannerItems = [
         {
-            label: "Découvrez le plan interactif de 36 églises dans la rubrique « Que peut-on visiter ? »",
+            label: "Découvrez le plan interactif de 46 églises dans la rubrique « Que peut-on visiter ? »",
             href: 'depliants-eglises.html'
         },
         {
@@ -2820,7 +3386,7 @@
         },
         actualites: actualites,    // feed unifié + source de la cloche
         bannerItems: bannerItems,  // bandeau "Nouveau" en haut des pages
-        eglisesVisite: eglisesVisite, // 37 fiches églises (page 'Que peut-on visiter ?')
-        eglisesPlans: eglisesPlans    // plans interactifs (36 églises, données issues des dépliants)
+        eglisesVisite: eglisesVisite, // 47 fiches églises (page 'Que peut-on visiter ?')
+        eglisesPlans: eglisesPlans    // plans interactifs (46 églises, données issues des dépliants)
     };
 })();

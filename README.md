@@ -37,7 +37,7 @@ Le script lance simplement `python3 -m http.server 8080`. Aucune dépendance, au
 | `generic.html` | Qui sommes-nous ? | Présentation asso, 3 colonnes + frise chronologique |
 | `qu-est-ce-qu-un-retable.html` | Qu'est-ce qu'un retable ? | Hero, texte collectif (composant), 2 articles scientifiques |
 | `textcollectif.html` | (sous-page) | Essai en 4 thèmes (matériaux, structure, évolution, emplacement) |
-| `depliants-eglises.html` | Que peut-on visiter ? | Grille 37 fiches églises + carrousel vitraux d'Arnèke |
+| `depliants-eglises.html` | Que peut-on visiter ? | Grille 47 fiches églises + carrousel vitraux d'Arnèke |
 | `actualites.html` | Actualités | Feed unifié filtrable (recherche + catégorie + pagination) |
 | `boutique.html` | Boutique | 4 produits + bon de commande |
 
@@ -137,7 +137,7 @@ Tous définis dans `js/vue-components.js`, enregistrés via `window.RFComponents
 | `rf-texte-collectif` | Bloc d'intro du texte collectif | inline |
 | `rf-article-hertel` / `rf-article-oger` | Cards des 2 articles scientifiques | `RFContent.articles.{hertel,oger}` (HTML) |
 | `rf-gallery-carousel` | Carrousel retables (accueil) | `RFContent.galleries.retables` |
-| `rf-eglises-grid` | Grille 37 fiches églises avec recherche | `RFContent.eglisesVisite` |
+| `rf-eglises-grid` | Grille 47 fiches églises avec recherche | `RFContent.eglisesVisite` |
 | `rf-gallery-arneke` | Carrousel des 28 vitraux d'Arnèke | `RFContent.galleries.eglises.arneke` |
 | `rf-actu-feed` | Feed actualités (recherche + filtres + pagination) | `RFContent.actualites` |
 | `rf-newsletter-cta` | CTA "Lettre d'infos" | inline |

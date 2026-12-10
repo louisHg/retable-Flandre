@@ -16,7 +16,7 @@
 //
 //   Galeries / feeds
 //     rf-gallery-carousel     carrousel retables d'accueil      (data: RFContent.galleries.retables)
-//     rf-eglises-grid         grille des 37 fiches églises      (data: RFContent.eglisesVisite)
+//     rf-eglises-grid         grille des 47 fiches églises      (data: RFContent.eglisesVisite)
 //     rf-gallery-arneke       carrousel vitraux du livre         (data: RFContent.galleries.eglises.vitrauxLivre)
 //     rf-actu-feed            feed actualités filtrable          (data: RFContent.actualites)
 //
